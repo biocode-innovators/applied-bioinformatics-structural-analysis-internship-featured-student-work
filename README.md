@@ -1,3 +1,5 @@
+# Review From our Featured Batch 3 student 
+
 Practical Structural Bioinformatics Workflow
 Integrating Sequence Analysis, Protein Structure Prediction, Refinement, and Validation Using Computational Biology Tools
 
@@ -65,3 +67,7 @@ I am especially grateful to Ms. Abeera Iftikhar for her continuous guidance, men
 
 Participating in this internship was a valuable learning experience that strengthened both my theoretical understanding and practical skills in structural bioinformatics. Working through the complete workflow—from sequence retrieval to structure validation—helped me appreciate how computational tools can be integrated to study protein structure and function systematically.
 Beyond learning individual bioinformatics techniques, I developed a structured approach to protein analysis, improved my problem-solving and data interpretation skills, and gained confidence in performing complete structural bioinformatics workflows independently. This repository reflects my progress, practical experience, and the knowledge I acquired throughout the internship.
+
+#Student work 
+
+https://github.com/namralatif2005-lang/Applied-Bioinformatics-Structural-Analysis-Internship.git
